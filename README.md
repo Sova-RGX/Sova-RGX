@@ -1,136 +1,111 @@
-# <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"> Hey there! I'm Arshav
+<div align="center">
 
-### 💻 Computer Science & Business Systems Student
-### 🚀 Aspiring Software Engineer | AI Enthusiast | Full Stack Learner
+<table width="100%">
+<tr>
+<td width="64%" valign="middle">
+<p><sub>RECRUITER SIGNAL BRIEF · sova-rgx</sub></p>
+<h1>Arshav Chakraborty</h1>
+<h2>Frontend or full-stack engineer</h2>
+<p>Im Arshav , i completed my schooling from Delhi Public School Ruby Park . Currently pursuing computer science engineering in NSEC .</p>
+<p><strong>● Building and sharing work in public</strong></p>
 
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=Sova-RGX&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
+<p><a href="https://github.com/sova-rgx">GitHub</a></p>
+</td>
+<td width="36%" valign="middle" align="center">
+<img src="https://avatars.githubusercontent.com/u/275514927?u=2e650c839c31497494bda286bae33d290e18f96d&amp;v=4" width="180" alt="Arshav Chakraborty GitHub avatar" />
+</td>
+</tr>
+</table>
+</div>
+
+<h2>What teams can evaluate quickly</h2>
+
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · Jupyter Notebook · HTML</p></td>
+<td width="33%" valign="top"><h3>Public proof</h3><p>3 repositories · 2 stars</p></td>
+<td width="33%" valign="top"><h3>Momentum</h3><p>20 contributions · 8 active days</p></td>
+</tr>
+</table>
+
+<p><sub>Im Arshav , i completed my schooling from Delhi Public School Ruby Park . Currently pursuing computer science engineering in NSEC .</sub></p>
+
+<h2>Proof at a glance</h2>
+
+<table width="100%">
+<tr>
+<td width="25%" align="center"><strong>3</strong><br /><sub>Repositories</sub></td>
+<td width="25%" align="center"><strong>2</strong><br /><sub>Stars</sub></td>
+<td width="25%" align="center"><strong>20</strong><br /><sub>Contributions</sub></td>
+<td width="25%" align="center"><strong>0</strong><br /><sub>Followers</sub></td>
+</tr>
+</table>
+
+<p align="center">
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=sova-rgx"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=sova-rgx&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F275514927%3Fu%3D2e650c839c31497494bda286bae33d290e18f96d%26v%3D4&v=recruiter-stats-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stats?username=sova-rgx&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F275514927%3Fu%3D2e650c839c31497494bda286bae33d290e18f96d%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Arshav Chakraborty GitHub proof metrics" />
+</picture></a>
 </p>
 
----
+<h2>Selected work</h2>
 
-# 💫 About Me
+<table width="100%">
+<tr>
+<td width="58%" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=sova-rgx&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F275514927%3Fu%3D2e650c839c31497494bda286bae33d290e18f96d%26v%3D4&repos=sova-rgx%2FSova-RGX%2Csova-rgx%2FATTORNEY-AI-%2Csova-rgx%2FMinor_Projects&v=recruiter-projects-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=sova-rgx&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F275514927%3Fu%3D2e650c839c31497494bda286bae33d290e18f96d%26v%3D4&repos=sova-rgx%2FSova-RGX%2Csova-rgx%2FATTORNEY-AI-%2Csova-rgx%2FMinor_Projects&v=recruiter-projects-1&mode=dark" width="100%" alt="Arshav Chakraborty selected projects" />
+</picture>
+</td>
+<td width="42%" valign="top">
+<h3><a href="https://github.com/Sova-RGX/Sova-RGX">Sova-RGX</a></h3>
+<p>A selected public project.</p>
+<p><sub>⭐ 1 · 🍴 0</sub></p>
+<p><a href="https://github.com/Sova-RGX/Sova-RGX">Read the repository →</a></p>
+</td>
+</tr>
+</table>
 
-🔭 **Currently Working On**
-- 🚀 Building my Software Engineering Portfolio
-- 💻 Solving Data Structures & Algorithms
-- 📚 Python 100 Questions Challenge
-- 🌱 Learning Full Stack Development & AI
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3><a href="https://github.com/Sova-RGX/ATTORNEY-AI-">ATTORNEY-AI-</a></h3><p>A selected public project.</p><p><sub>HTML · ⭐ 1</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/Sova-RGX/Minor_Projects">Minor_Projects</a></h3><p>This repository is created to hold the various projects ill be working on</p><p><sub>Jupyter Notebook · ⭐ 0</sub></p></td>
+</tr>
+</table>
 
-🌱 **Currently Learning**
-- C++
-- Python
-- JavaScript
-- HTML & CSS
-- MongoDB
-- SQL & NoSQL
-- Git & GitHub
+<h2>Technical toolkit</h2>
 
-🤝 **Open to Collaborate On**
-- Open Source Projects
-- AI Applications
-- Full Stack Web Development
-- Hackathons
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=sova-rgx&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F275514927%3Fu%3D2e650c839c31497494bda286bae33d290e18f96d%26v%3D4&v=recruiter-stack-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stack?username=sova-rgx&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F275514927%3Fu%3D2e650c839c31497494bda286bae33d290e18f96d%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Arshav Chakraborty technology stack" />
+</picture>
+</p>
 
-🎯 **Current Goals**
-- Crack Software Engineering Placements
-- Build impactful AI & Full Stack Projects
-- Contribute to Open Source
+<table width="100%">
+<tr>
+<td width="50%" align="center"><strong>Jupyter Notebook</strong><br /><sub>90% of public code</sub></td>
+<td width="50%" align="center"><strong>HTML</strong><br /><sub>10% of public code</sub></td>
+</tr>
+</table>
 
-⚡ **Fun Fact**
+<h2>Consistency signal</h2>
 
-> Starting from **ground zero** — building one repository, one project, and one commit at a time.
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=sova-rgx&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F275514927%3Fu%3D2e650c839c31497494bda286bae33d290e18f96d%26v%3D4&v=recruiter-heatmap-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=sova-rgx&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F275514927%3Fu%3D2e650c839c31497494bda286bae33d290e18f96d%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Arshav Chakraborty contribution activity" />
+</picture>
+</p>
 
----
+<hr />
 
-## 🌐 Connect With Me
+<table width="100%">
+<tr>
+<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
+<td width="38%" valign="middle" align="right"><a href="https://github.com/sova-rgx">GitHub</a></td>
+</tr>
+</table>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Arshav-Chakraborty)
-
----
-
-# 💻 Tech Stack
-
-### 💻 Languages
-
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-
-### 🌐 Web
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-### 🗄️ Database
-
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
-
-### ⚙️ Tools
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-
----
-
-# 📊 GitHub Stats
-
-![](https://github-readme-stats.shion.dev/api?username=Sova-RGX&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true)
-
-![](https://streak-stats.demolab.com?user=Sova-RGX&theme=tokyonight&hide_border=true)
-
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Sova-RGX&layout=compact&theme=tokyonight&hide_border=true)
-
----
-
-# 🏆 GitHub Trophies
-
-![](https://github-profile-trophy.vercel.app/?username=Sova-RGX&theme=tokyonight&no-frame=true&margin-w=15)
-
----
-
-## 📈 Contribution Graph
-
-[![Arshav's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Sova-RGX&theme=tokyo-night)](https://github.com/Sova-RGX)
-
----
-
-## ✍️ Developer Quote
-
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
-
----
-
-## 🚀 Featured Repositories
-
-Coming Soon...
-
-- 🐍 Python 100 Questions
-- 📚 C Programming
-- ⚡ C++ Programming
-- 🧩 Object-Oriented Programming
-- 🍃 MongoDB Practice
-- 🤖 Attorney.AI
-- 💡 LeetCode Solutions
-
----
-
-### ⭐ Thanks for visiting my profile!
-
-<!--
-**Sova-RGX/Sova-RGX** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center"><sub>Arshav Chakraborty · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=sova-rgx">GitSkins</a></sub></p>
